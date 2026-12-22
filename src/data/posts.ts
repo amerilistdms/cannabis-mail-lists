@@ -18,6 +18,137 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "cbd-email-list-marketing-for-wellness-brands",
+    category: "CBD Email Marketing",
+    title: "CBD Email List Marketing: How Wellness Brands Reach Opt-In Buyers",
+    image: "/images/blog/article-hero3.jpg",
+    excerpt:
+      "CBD brands face the same ad-platform limits as cannabis retailers, but email still opens a direct path to wellness buyers. Learn how a targeted CBD email list helps you reach opt-in consumers without wasting spend on broad audiences.",
+    seoDescription:
+      "Use a CBD email list to reach opt-in wellness buyers, improve deliverability, and grow CBD brand sales with compliant, targeted email marketing.",
+    content: [
+      {
+        type: "heading",
+        text: "Why CBD Brands Need a Better Path Than Paid Social Alone",
+      },
+      {
+        type: "paragraph",
+        text: "CBD oils, gummies, topicals, and supplements sit in a gray zone for many digital ad networks. Campaigns get rejected, audiences get narrowed, and cost-per-click climbs while response rates fall. For wellness brands that already know who buys CBD, a [CBD email list](/list-options#cbd-users-list) creates a direct, measurable channel that does not depend on platform policy changes.",
+      },
+      {
+        type: "paragraph",
+        text: "Unlike interruptive ads, permission-based email reaches people who have already shown interest in CBD and alternative wellness products—so your creative spends more time in the inbox and less time fighting for attention in a feed.",
+      },
+      {
+        type: "heading",
+        text: "What Makes a CBD Email List Different From a Generic Consumer File",
+      },
+      {
+        type: "paragraph",
+        text: "A generic wellness or supplement file is not the same as a cannabis-adjacent CBD audience. Buyers who respond to CBD offers often share lifestyle, health, and purchase indicators that a broad consumer database never captures. That is why marketers who specialize in [cannabis audience data categories](/list-options) separate CBD buyers from recreational cannabis users, dispensary shoppers, and medical audiences.",
+      },
+      {
+        type: "lead",
+        text: "A strong CBD email marketing file typically lets you select:",
+      },
+      {
+        type: "list",
+        items: [
+          "CBD product buyers: consumers associated with oils, capsules, edibles, topicals, and other CBD purchases.",
+          "Wellness and alternative health affinity: households interested in natural remedies, recovery, sleep, and lifestyle wellness offers.",
+          "Geographic cannabis markets: state, county, city, or ZIP targeting aligned with where your brand can legally sell and ship.",
+          "Demographics and lifestyle filters: age, income, and interest indicators that match your best existing customers.",
+          "Lookalike prospects: modeled audiences built from your current buyer file using [audience profiling and modeling](/services).",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/article-mid.jpg",
+        alt: "CBD brand marketer reviewing opt-in email audience segments",
+      },
+      {
+        type: "heading",
+        text: "Opt-In Leads Protect Deliverability and Brand Trust",
+      },
+      {
+        type: "paragraph",
+        text: "Email performance in cannabis-adjacent categories is fragile. Filters already treat the industry with extra scrutiny, so unverified addresses and non-permissioned contacts can sink a sender reputation quickly. Opt-in email leads—contacts compiled with consent to receive offers—improve inbox placement and keep engagement metrics healthier over time.",
+      },
+      {
+        type: "callout",
+        text: "If a provider cannot explain how CBD interest was identified and whether records are permission-based, treat that file as a risk—not an opportunity.",
+      },
+      {
+        type: "paragraph",
+        text: "Understanding [how cannabis industry data gets compiled](/blog/how-cannabis-industry-data-gets-compiled) helps you ask better questions before you buy: source mix, refresh cadence, verification method, and suppression of opted-out or invalid addresses.",
+      },
+      {
+        type: "heading",
+        text: "Campaign Ideas That Convert CBD and Wellness Buyers",
+      },
+      {
+        type: "lead",
+        text: "Use your CBD email list for offers that match how these consumers actually shop:",
+      },
+      {
+        type: "list",
+        items: [
+          "New product launches: introduce tinctures, sleep gummies, or topicals with education-first copy and a clear first-order incentive.",
+          "Replenishment and subscription offers: remind buyers when it is time to reorder and make recurring delivery the easiest option.",
+          "Seasonal wellness campaigns: align messaging with stress, recovery, travel, or holiday wellness routines.",
+          "Bundle and loyalty promotions: reward repeat CBD purchasers with exclusive bundles rather than one-size-fits-all discounts.",
+          "Cross-channel follow-up: support email with postal outreach when you also maintain a cannabis mailing list for the same market.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Keep CBD Email Marketing Compliant and Measurable",
+      },
+      {
+        type: "paragraph",
+        text: "Compliance is part of performance. Follow state rules for CBD advertising claims, keep creative adult-focused, and include a clear unsubscribe in every send. Pair that discipline with tracking: unique promo codes, dedicated landing pages, and segment-level reporting so you know which ZIP Codes and buyer types respond.",
+      },
+      {
+        type: "list",
+        items: [
+          "Start with a focused test: one state or a cluster of ZIP Codes before a national drop.",
+          "Lead with value, not hype: product benefits, usage tips, and transparent offers outperform vague lifestyle copy.",
+          "Suppress and refresh: remove hard bounces and unsubscribes after every campaign.",
+          "Compare segments: CBD buyers vs. broader cannabis users to see which file drives lower cost per order.",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/article-idea.jpg",
+        alt: "Planning a compliant CBD email marketing campaign",
+      },
+      {
+        type: "heading",
+        text: "When to Combine CBD Email With Other Cannabis Audiences",
+      },
+      {
+        type: "paragraph",
+        text: "Some brands sell only CBD. Others sit next to dispensary traffic, medical cannabis interest, or lifestyle cannabis consumers. In those cases, email works best when you match the offer to the segment—rather than blasting one creative to every cannabis-interested contact. A [targeted cannabis email list](/blog/how-to-reach-cannabis-consumers-with-a-targeted-cannabis-email-list) strategy keeps CBD messaging separate from recreational or medical campaigns so relevance stays high.",
+      },
+      {
+        type: "heading",
+        text: "Get Free CBD Audience Counts for Your Market",
+      },
+      {
+        type: "paragraph",
+        text: "As a division of [AmeriList](/about), Cannabis Email Lists helps CBD and wellness brands reach verified, opt-in consumers through email, postal, and custom audience solutions.",
+      },
+      {
+        type: "paragraph",
+        text: "[Request free counts today](/contact#contact-form) to see how many CBD buyers and wellness-interested households are available in your target geography.",
+      },
+      {
+        type: "callout",
+        text: "Ready to grow with permission-based CBD email marketing? Ask AmeriList for counts, selects, and campaign recommendations tailored to your brand.",
+      },
+    ],
+  },
+  {
     slug: "multichannel-cannabis-marketing-direct-mail-and-email",
     category: "Multichannel Cannabis Marketing",
     title: "Multichannel Cannabis Marketing: How Direct Mail and Email Drive Dispensary Growth",
