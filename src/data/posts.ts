@@ -11,11 +11,106 @@ export type Post = {
   category: string;
   title: string;
   excerpt: string;
+  seoDescription?: string;
   image: string;
   content: ContentBlock[];
 };
 
 export const posts: Post[] = [
+  {
+    slug: "multichannel-cannabis-marketing-direct-mail-and-email",
+    category: "Multichannel Cannabis Marketing",
+    title: "Multichannel Cannabis Marketing: How Direct Mail and Email Drive Dispensary Growth",
+    image: "/images/blog/multichannel-direct-mail-hero.jpg",
+    excerpt:
+      "Relying on a single acquisition channel makes cannabis growth unpredictable. Discover how dispensaries and CBD brands combine targeted postal mailers with opt-in email campaigns to increase response rates and bypass digital ad restrictions.",
+    seoDescription:
+      "Combine cannabis direct mail and opt-in email lists to boost dispensary traffic, reach CBD buyers, and outperform restricted digital ad channels.",
+    content: [
+      {
+        type: "heading",
+        text: "Why Single-Channel Cannabis Campaigns Hit a Ceiling",
+      },
+      {
+        type: "paragraph",
+        text: "Dispensaries, CBD brands, and cannabis delivery services face a unique marketing hurdle: major social and search networks restrict paid cannabis ads, and even approved digital placements suffer from rising costs and banner fatigue. Relying on one channel leaves too many qualified prospects unreached.",
+      },
+      {
+        type: "paragraph",
+        text: "That is why experienced cannabis marketers are shifting to [multichannel marketing solutions](/services) that coordinate physical direct mail with permission-based email outreach using the same verified audience file.",
+      },
+      {
+        type: "heading",
+        text: "Build Precision Around Your Trade Area and Buyer Segments",
+      },
+      {
+        type: "paragraph",
+        text: "Effective multichannel outreach starts with disciplined segmentation. Rather than blanketing an entire metro area, you can filter [cannabis audience data categories](/list-options) by geography, purchasing indicators, and lifestyle affinity.",
+      },
+      {
+        type: "lead",
+        text: "High-performing segments for dispensaries and wellness brands include:",
+      },
+      {
+        type: "list",
+        items: [
+          "Local dispensary trade areas: target households within driving or delivery distance of your storefront by ZIP Code, city, or county.",
+          "Active dispensary shoppers: reach consumers with retail cannabis engagement indicators for grand openings, loyalty perks, and seasonal promotions.",
+          "CBD and alternative wellness buyers: connect with households already purchasing CBD oils, gummies, topicals, and supplements.",
+          "Medical cannabis audiences: tailor compliant messaging for patient-focused clinics, caregivers, and medical brands.",
+          "Lookalike prospect households: expand beyond your current customer list using audience profiling and modeling.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "How Direct Mail and Email Reinforce Each Other",
+      },
+      {
+        type: "paragraph",
+        text: "A physical postcard earns immediate visibility in the home, while a follow-up from a [targeted cannabis email list](/blog/how-to-reach-cannabis-consumers-with-a-targeted-cannabis-email-list) makes it effortless to click, browse menus, or claim an offer on mobile.",
+      },
+      {
+        type: "callout",
+        text: "When a consumer sees your brand in the mailbox and again in their inbox a few days later, recognition climbs—and acquisition costs drop.",
+      },
+      {
+        type: "lead",
+        text: "A simple three-step cadence to test in your market:",
+      },
+      {
+        type: "list",
+        items: [
+          "Touch 1 (Direct Mail): drop a clean, adult-focused postcard with a dedicated QR code or first-visit promo code.",
+          "Touch 2 (Opt-In Email): send a matching email offer 48 to 72 hours after mail delivery to capture immediate digital clicks.",
+          "Touch 3 (Measure & Optimize): compare redemptions by ZIP Code and audience segment, then scale the top-performing neighborhoods.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Why Verified Data Protects Your Marketing Budget",
+      },
+      {
+        type: "paragraph",
+        text: "Multichannel campaigns only work when postal and email records are clean, deduplicated, and current. Knowing [how cannabis industry data gets compiled](/blog/how-cannabis-industry-data-gets-compiled) helps you avoid outdated lists that waste postage and hurt email deliverability.",
+      },
+      {
+        type: "paragraph",
+        text: "With [data enhancement and audience modeling](/services), you can also append missing contact channels to your existing customer file—turning postal-only buyers into multichannel prospects.",
+      },
+      {
+        type: "heading",
+        text: "Launch Your Next Campaign With Verified Counts",
+      },
+      {
+        type: "paragraph",
+        text: "Backed by more than two decades of direct marketing expertise at [AmeriList](/about), Cannabis Email Lists helps dispensaries, CBD companies, and agencies reach verified cannabis consumers nationwide.",
+      },
+      {
+        type: "paragraph",
+        text: "[Request free counts for your market](/contact#contact-form) to see how many qualified households and opt-in email leads are available in your target area.",
+      },
+    ],
+  },
   {
     slug: "how-to-reach-cannabis-consumers-with-a-targeted-cannabis-email-list",
     category: "Cannabis Email Marketing",

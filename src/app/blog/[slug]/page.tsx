@@ -28,9 +28,27 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   }
   return createPageMetadata({
     title: post.title,
-    description: post.excerpt,
+    description: post.seoDescription ?? post.excerpt,
     path: `/blog/${post.slug}`,
     image: post.image,
+  });
+}
+
+function renderInlineLinks(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!match) return part;
+    const [, label, href] = match;
+    return (
+      <Link
+        key={`${href}-${i}`}
+        href={href}
+        className="font-medium text-blue underline decoration-blue/40 underline-offset-2 transition-colors hover:text-green hover:decoration-green"
+      >
+        {label}
+      </Link>
+    );
   });
 }
 
@@ -39,14 +57,14 @@ function Block({ block }: { block: ContentBlock }) {
     case "heading":
       return <h2 className="text-2xl font-bold text-blue">{block.text}</h2>;
     case "paragraph":
-      return <p className="text-base leading-6 text-foreground">{block.text}</p>;
+      return <p className="text-base leading-6 text-foreground">{renderInlineLinks(block.text)}</p>;
     case "lead":
       return <p className="text-base font-bold leading-6 text-foreground">{block.text}</p>;
     case "list":
       return (
         <ul className="list-disc space-y-1 pl-6 text-base leading-6 text-foreground">
           {block.items.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}>{renderInlineLinks(item)}</li>
           ))}
         </ul>
       );
